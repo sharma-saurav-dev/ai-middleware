@@ -1,0 +1,9 @@
+{
+  "name": "ai-prompt-windsurf",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend install && npm --prefix frontend run dev",
+    "dev:backend": "cd backend && .venv/bin/uvicorn app.main:app --reload",
+    "dev": "sh ./run.sh"
+  }
+}

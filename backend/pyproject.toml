@@ -1,0 +1,15 @@
+[project]
+name = "ai-prompt-windsurf-backend"
+version = "0.1.0"
+description = "FastAPI backend for AI prompt middleware with validation, pagination, and structured responses."
+dependencies = [
+  "fastapi==0.115.0",
+  "uvicorn==0.24.0",
+  "python-dotenv==1.0.0",
+  "pydantic==2.9.0",
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+serve = "uvicorn app.main:app --reload"
